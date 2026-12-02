@@ -170,9 +170,9 @@ The project follows these implementation steps:
 
 The complete implementation, including data preprocessing, LSTM model construction, model training, evaluation, and visualization, is available in the Google Colab notebook.
 
-**Google Colab Notebook:** [Insert your Google Colab notebook link here]
+**Google Colab Notebook:** https://colab.research.google.com/drive/1-uZOvyRqLDKsDfIgXHijLcRWkuC3t3r5?usp=sharing
 
-**Dataset:** https://raw.githubusercontent.com/jbrownlee/Datasets/master/daily-min-temperatures.csv
+**Dataset:** https://github.com/jbrownlee/Datasets/blob/master/daily-min-temperatures.csv
 
 ---
 
