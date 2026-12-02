@@ -73,8 +73,7 @@ The dataset contains historical daily minimum temperature measurements recorded 
 ### Dataset Source
 
 The dataset is available from the following source:
-
-https://raw.githubusercontent.com/jbrownlee/Datasets/master/daily-min-temperatures.csv
+https://github.com/jbrownlee/Datasets/blob/master/daily-min-temperatures.csv
 
 ### Data Preprocessing
 
